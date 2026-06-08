@@ -1069,7 +1069,7 @@ a {
   display: block;
   width: 30px;
   height: 12px;
-  background: url("../img/arrowmenu.svg") center/contain no-repeat;
+  background: url("../img/svg/arrowmenu.svg") center/contain no-repeat;
 }
 
 .modal-products-cream {
@@ -2477,7 +2477,7 @@ a {
   content: "";
   width: 12px;
   height: 12px;
-  background-image: url("/img/svg/headerarrow.svg");
+  background-image: url("../img/svg/headerarrow.svg");
   background-position: center;
   background-repeat: no-repeat;
   background-size: contain;
