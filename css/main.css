@@ -761,7 +761,7 @@ a {
   top: -21px;
   width: 684px;
   height: 820px;
-  background-image: url("/img/icecreambig.png");
+  background-image: url("../img/icecreambig.png");
   background-repeat: no-repeat;
   background-size: contain;
   background-position: center;
@@ -774,7 +774,7 @@ a {
   bottom: 0;
   width: 100%;
   height: 384px;
-  background-image: url("/img/svg/point.svg");
+  background-image: url("../img/svg/point.svg");
   background-repeat: no-repeat;
   background-size: contain;
   background-position: center bottom;
@@ -1069,7 +1069,7 @@ a {
   display: block;
   width: 30px;
   height: 12px;
-  background: url("/img/svg/arrowmenu.svg") center/contain no-repeat;
+  background: url("../img/arrowmenu.svg") center/contain no-repeat;
 }
 
 .modal-products-cream {
